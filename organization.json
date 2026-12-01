@@ -23,9 +23,12 @@
   "trusts": [
     { "org": "anthropic", "artifactTypes": { "skills": {} } },
     { "org": "openai", "artifactTypes": { "skills": {} } },
-    { "org": "aws", "artifactTypes": { "skills": {} } },
+    { "org": "aws", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
     { "org": "google", "artifactTypes": { "skills": {}, "mcp": {}, "agents": {} } },
     { "org": "eclipsesource", "artifactTypes": { "mcp": {} } },
-    { "org": "ai-registry", "artifactTypes": { "skills": {} } }
+    { "org": "ai-registry", "artifactTypes": { "skills": {} } },
+    { "org": "typefox", "artifactTypes": { "skills": {} } },
+    { "org": "docker", "artifactTypes": { "skills": {}, "mcp": {} } },
+    { "org": "opcoach", "artifactTypes": { "mcp": {} } }
   ]
 }
