@@ -21,11 +21,19 @@
     }
   ],
   "trusts": [
-    { "org": "anthropic", "artifactTypes": { "skills": {} } },
-    { "org": "openai", "artifactTypes": { "skills": {} } },
-    { "org": "aws", "artifactTypes": { "skills": {} } },
-    { "org": "google", "artifactTypes": { "skills": {}, "mcp": {}, "agents": {} } },
+    { "org": "anthropic", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "openai", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "aws", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "google", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {}, "agents": {} } },
     { "org": "eclipsesource", "artifactTypes": { "mcp": {} } },
-    { "org": "ai-registry", "artifactTypes": { "skills": {} } }
+    { "org": "ai-registry", "artifactTypes": { "skills": {} } },
+    { "org": "typefox", "artifactTypes": { "skills": {} } },
+    { "org": "docker", "artifactTypes": { "skills": {}, "mcp": {} } },
+    { "org": "opcoach", "artifactTypes": { "mcp": {} } },
+    { "org": "nvidia", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "gitlab", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "jetbrains", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "atlassian", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
+    { "org": "github", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } }
   ]
 }
