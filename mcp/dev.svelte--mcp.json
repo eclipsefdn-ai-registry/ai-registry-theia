@@ -1,0 +1,19 @@
+{
+    "serverId": "dev.svelte/mcp",
+    "date": "2026-12-21",
+    "config": {
+        "type": "streamable-http",
+        "url": "https://mcp.svelte.dev/mcp",
+        "notes": "Official remote Svelte MCP server. Works without authentication. Provides Svelte and SvelteKit documentation lookup and a Svelte code autofixer."
+    },
+    "installConfigs": [
+        {
+            "tool": "theia-ide",
+            "config": "derived"
+        },
+        {
+            "tool": "theia-ide-next",
+            "config": "derived"
+        }
+    ]
+}
