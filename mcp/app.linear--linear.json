@@ -1,9 +1,9 @@
 {
     "serverId": "app.linear/linear",
-    "date": "2026-06-10",
+    "date": "2026-12-21",
     "config": {
-        "type": "sse",
-        "url": "https://mcp.linear.app/sse",
+        "type": "streamable-http",
+        "url": "https://mcp.linear.app/mcp",
         "oauth": {},
         "notes": "Remote Linear MCP server. No API key is required: on first connection your client opens a browser to authorize access to your Linear workspace via OAuth. Provides tools to manage Linear issues, projects, and teams.",
         "serverKey": "linear"

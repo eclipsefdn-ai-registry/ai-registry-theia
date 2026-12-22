@@ -1,0 +1,16 @@
+{
+    "skillId": "io.github.shadcn-ui/shadcn",
+    "date": "2026-12-21",
+    "source": {
+        "url": "https://github.com/shadcn-ui/ui.git",
+        "path": "skills/shadcn"
+    },
+    "installConfigs": [
+        {
+            "tool": "theia-ide"
+        },
+        {
+            "tool": "theia-ide-next"
+        }
+    ]
+}

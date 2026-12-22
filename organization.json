@@ -24,7 +24,7 @@
     { "org": "anthropic", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
     { "org": "openai", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
     { "org": "aws", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
-    { "org": "google", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {}, "agents": {} } },
+    { "org": "google", "artifactTypes": { "skills": {}, "mcp": {}, "plugins": {} } },
     { "org": "eclipsesource", "artifactTypes": { "mcp": {} } },
     { "org": "ai-registry", "artifactTypes": { "skills": {} } },
     { "org": "typefox", "artifactTypes": { "skills": {} } },
